@@ -1,0 +1,1 @@
+<PASTE THE FULL image_resizer.py CODE FROM ABOVE HERE>
